@@ -4,68 +4,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Preventa | Sonorización Literaria Distribuida</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/css/animate.css">
+    <link rel="stylesheet" href="/static/css/lineicons.css">
+    <link rel="stylesheet" href="/static/css/ud-styles.css">
+    <link rel="stylesheet" href="/static/css/custom.css">
 </head>
-<body class="bg-gray-900 text-white font-sans antialiased min-h-screen">
+<body>
 
-    <div class="max-w-4xl mx-auto px-6 py-12">
-        <div class="text-center mb-16">
-            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight">
-                Sonorización de <span class="text-indigo-400">Estructuras Literarias</span>
+    <div class="container py-5">
+        <div class="hero-section animate__animated animate__fadeIn">
+            <h1 class="display-4 fw-bold mb-4 text-white">
+                Sonorización de <span class="text-primary-custom">Estructuras Literarias</span>
             </h1>
-            <p class="text-lg text-gray-300 mb-8">
-                Un sistema distribuido (MIDI-Sockets) que transforma la lectura en una experiencia auditiva inmersiva.
+            <p class="lead mb-5">
+                El proyecto se trara de un sistema distribuido (MIDI-Sockets) que transforma la lectura en una experiencia de audio inmersiva. 🎶
             </p>
             
-            <form id="suscripcion-form" class="flex flex-col sm:flex-row justify-center gap-4 max-w-lg mx-auto mb-4">
-                <input type="email" id="email" placeholder="Ingresa tu correo" required
-                    class="w-full px-5 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500 focus:outline-none transition-colors text-white">
-                <button type="submit" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-lg transition-colors shadow-lg">
-                    Notificarme
-                </button>
-            </form>
-            <div id="mensaje" class="text-sm font-medium h-6"></div>
-        </div>
-
-        <div class="mb-16">
-            <h2 class="text-2xl font-bold mb-6 text-center border-b border-gray-700 pb-2">Avance del Proyecto</h2>
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); overflow: hidden; border-radius: 8px; will-change: transform;">
-                <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
-                    src="https://www.canva.com/design/DAHBWg6SS2M/VRjzrjFPhYYxQ4xpO5zc-A/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
-                </iframe>
+            <div class="mb-5">
+                <a href="https://github.com/jose32005/dist-proyecto" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg rounded-pill px-4">
+                    <i class="lni lni-github-original me-2"></i> Ver Repositorio en GitHub
+                </a>
             </div>
-            <p class="text-center text-sm text-gray-400 mt-2">
-                <a href="https://www.canva.com/design/DAHBWg6SS2M/VRjzrjFPhYYxQ4xpO5zc-A/watch" target="_blank" rel="noopener" class="hover:text-indigo-400 underline">Ver presentación original en Canva</a>
+            
+            <p class="lead mb-5">
+                Puedes dejar tu correo para recibir las últimas actualizaciones sobre el proyecto y ser el primero en probarlo cuando esté listo. ¡Gracias por tu interés! 🙌
             </p>
+            <div class="row justify-content-center mb-3">
+                <div class="col-md-8 col-lg-6">
+                    <form id="suscripcion-form" class="d-flex gap-2">
+                        <input type="email" id="email" placeholder="Ingresa tu correo" required class="form-control form-control-lg form-control-custom rounded-pill">
+                        <button type="submit" class="btn btn-primary btn-lg rounded-pill px-4" style="background-color: #597df2; border: none;">
+                            Notificarme
+                        </button>
+                    </form>
+                    <div id="mensaje" class="mt-2 text-center" style="height: 24px;"></div>
+                </div>
+            </div>
         </div>
 
-        <div class="mb-16 bg-gray-800 p-8 rounded-xl border border-gray-700 shadow-sm">
-            <h2 class="text-2xl font-bold mb-4 text-indigo-400">¿De qué trata este sistema?</h2>
-            <p class="text-gray-300 mb-4 leading-relaxed">
-                Este proyecto explora la intersección entre los <strong>Sistemas Distribuidos y el Análisis de Datos No Convencional</strong>. En lugar de utilizar síntesis de voz tradicional (Text-to-Speech), nuestro sistema analiza obras literarias clásicas (como <em>El Quijote</em> o <em>el cantr de Mio Cid</em>) para extraer su huella digital sintáctica y gramatical.
+        <div class="content-card animate__animated animate__fadeInUp">
+            <h2 class="h3 fw-bold mb-4 text-center border-bottom border-secondary pb-3 text-primary-custom">Avance del Proyecto</h2>
+            <div class="video-container">
+                <iframe loading="lazy" src="https://www.canva.com/design/DAHBWg6SS2M/VRjzrjFPhYYxQ4xpO5zc-A/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
+            </div>
+        </div>
+
+        <div class="content-card animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+            <h2 class="h3 fw-bold mb-4 text-primary-custom">¿De qué trata este sistema?</h2>
+            <p class="mb-4">
+                El presente proyecto explora la intersección entre los Sistemas Distribuidos y el Análisis de Datos No Convencional. El objetivo es procesar obras literarias clásicas (como El Quijote y el Cantar de mio Cid) en nodos independientes, transformando la estructura sintáctica y gramatical en eventos sonoros.
             </p>
-            <ul class="list-disc list-inside text-gray-300 space-y-2 mb-4">
-                <li><strong>Procesamiento Distribuido:</strong> Múltiples nodos trabajan en paralelo comunicándose vía Sockets TCP/IP.</li>
-                <li><strong>Generación MIDI:</strong> El texto es tokenizado, normalizado y mapeado a eventos sonoros musicales.</li>
+            <ul class="mb-0">
+                <li class="mb-2"><strong>Procesamiento Distribuido:</strong> Múltiples nodos trabajan en paralelo comunicándose vía Sockets TCP/IP.</li>
+                <li class="mb-2"><strong>Generación MIDI:</strong> El texto es tokenizado, normalizado y mapeado a eventos sonoros musicales.</li>
                 <li><strong>Análisis Comparativo:</strong> Permite descubrir la "firma sonora" rítmica oculta en los grandes clásicos de la literatura.</li>
             </ul>
         </div>
 
-        <div class="mb-16">
-            <h2 class="text-2xl font-bold mb-6 text-center border-b border-gray-700 pb-2">Documentación Técnica</h2>
-            <div class="bg-gray-800 p-2 rounded-xl border border-gray-700">
-                <iframe src="/static/enunciado_proyecto.pdf" width="100%" height="600px" class="rounded-lg border-none">
-                    Tu navegador no soporta la visualización de PDFs. <a href="/static/enunciado_proyecto.pdf" class="text-indigo-400 underline">Descarga el enunciado aquí</a>.
+        <div class="content-card animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+            <h2 class="h3 fw-bold mb-4 text-center border-bottom border-secondary pb-3 text-primary-custom">Documentación Técnica</h2>
+            <div class="rounded overflow-hidden">
+                <iframe src="/static/enunciado_proyecto.pdf" width="100%" height="600px" style="border: none; background-color: white;">
+                    Tu navegador no soporta PDFs. <a href="/static/enunciado_proyecto.pdf" class="text-primary-custom">Descarga el enunciado aquí</a>.
                 </iframe>
             </div>
         </div>
 
-        <div class="text-center mt-12 mb-8">
-            <h3 class="text-xl font-bold text-gray-400 mb-4">Desarrollado por el Equipo 10</h3>
-            <div class="flex justify-center gap-6 text-gray-300 font-medium">
-                <span>👤 Gustavo Mérida </span>
-                <span>👤 Jose Sebastiano </span>
-                <span>👤 Julene Arrue </span>
+        <div class="text-center mt-5 mb-4 animate__animated animate__fadeIn">
+            <h3 class="h5 fw-bold text-muted mb-3">Desarrollado por el Equipo 10</h3>
+            <div class="d-flex flex-wrap justify-content-center gap-4">
+                <span class="badge bg-secondary px-3 py-2 rounded-pill">👤 Gustavo Mérida </span>
+                <span class="badge bg-secondary px-3 py-2 rounded-pill">👤 Jose Sebastiano </span>
+                <span class="badge bg-secondary px-3 py-2 rounded-pill">👤 Julene Arrue </span>
             </div>
         </div>
     </div>
@@ -78,7 +90,7 @@
             e.preventDefault();
             const email = document.getElementById('email').value;
             mensajeDiv.textContent = 'Procesando...';
-            mensajeDiv.className = 'text-sm font-medium h-6 text-gray-400';
+            mensajeDiv.className = 'mt-2 text-center text-muted';
 
             try {
                 const response = await fetch('/api/suscribir', {
@@ -91,15 +103,15 @@
 
                 if (response.ok) {
                     mensajeDiv.textContent = data.mensaje;
-                    mensajeDiv.className = 'text-sm font-medium h-6 text-green-400';
+                    mensajeDiv.className = 'mt-2 text-center text-success fw-bold';
                     form.reset();
                 } else {
                     mensajeDiv.textContent = "Por favor, ingresa un correo válido.";
-                    mensajeDiv.className = 'text-sm font-medium h-6 text-red-400';
+                    mensajeDiv.className = 'mt-2 text-center text-danger fw-bold';
                 }
             } catch (error) {
                 mensajeDiv.textContent = "Error de conexión. Inténtalo más tarde.";
-                mensajeDiv.className = 'text-sm font-medium h-6 text-red-400';
+                mensajeDiv.className = 'mt-2 text-center text-danger fw-bold';
             }
         });
     </script>
